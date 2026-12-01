@@ -171,9 +171,16 @@
     "a12d4f417fac58d2e44e3909df9ae2e4168333e4b5f93432a9bf03210a7db6b1": "2026-11-30T14:55:14.208Z",
     "e193c5e51a4948f8da43ca15bffd0c23e1be4fbfe997b3c24b8fdac756f98fb9": "2026-11-30T14:55:14.208Z",
     "4f5790ef903025b2a4ed5e33f70718d60a40a90bee4b39d277b2d49920ddacac": "2026-11-30T14:55:14.208Z",
-    "959f13b2ee204eb19f438655037f76b2029993b5f4118c00b12795960305f2c6": "2026-11-30T14:55:14.208Z"
+    "959f13b2ee204eb19f438655037f76b2029993b5f4118c00b12795960305f2c6": "2026-11-30T14:55:14.208Z",
+    "0be1a5f1b359000c4d1f0c19bf1b80ae9ecf88bde4abee614304c6f1349460f1": "2026-12-01T05:32:11.106Z",
+    "70fc245154f9a87963c2de9ed514f4961e8792c76ffab64b3af3ddc661ec1b3b": "2026-12-01T05:32:11.106Z",
+    "bd0be68b51a9b51628039f47dbb6835ba8d1b12b79975242a61d6c50aab5ee58": "2026-12-01T05:32:11.106Z",
+    "459f9231f072734b4590a1615cc1be93c3b5d0f7a5de4e34549c75febbd543d6": "2026-12-01T05:32:11.106Z",
+    "0e098b452cea8eae6683ccf4f7ebb9e28b377e4c8467d84b5321402688f6c02d": "2026-12-01T05:32:11.106Z",
+    "95282c88a0748a5cce37cf65a8c4a452bf72cdb1bbb28f1da974369455902e8f": "2026-12-01T05:32:11.610Z",
+    "59d36326b79815aa5ce6718abd4a9aa9cc9ae84dd81ab0911e39b60449deef3c": "2026-12-01T05:32:11.611Z"
   },
-  "lastCheckDay": "2026-11-30",
+  "lastCheckDay": "2026-12-01",
   "sources": {
     "available": [
       "Guest pass directory",
@@ -189,20 +196,20 @@
     ]
   },
   "sourceBackoff": {
-    "Linux.do": "2026-11-30T20:54:58.459Z",
-    "Reddit posts": "2026-11-29T23:25:06.733Z",
+    "Linux.do": "2026-12-01T11:31:59.049Z",
+    "Reddit posts": "2026-12-01T06:01:59.049Z",
     "Reddit comments": "2026-11-30T15:24:58.459Z",
-    "Reddit public keyword search": "2026-11-30T15:24:58.459Z"
+    "Reddit public keyword search": "2026-12-01T06:01:59.049Z"
   },
   "searchCredits": {
-    "day": "2026-11-30",
-    "spent": 13,
-    "freeRemaining": 4713,
-    "resetsAt": "2026-12-01T00:00:00.000Z",
-    "dailyLimit": 4726
+    "day": "2026-12-01",
+    "spent": 11,
+    "freeRemaining": 4989,
+    "resetsAt": "2027-01-01T00:00:00.000Z",
+    "dailyLimit": 161
   },
   "xSearch": {
-    "completedAt": "2026-11-30T14:54:58.459Z"
+    "completedAt": "2026-12-01T05:31:59.049Z"
   },
-  "lastScanAt": "2026-11-30T14:54:58.459Z"
+  "lastScanAt": "2026-12-01T05:31:59.049Z"
 }

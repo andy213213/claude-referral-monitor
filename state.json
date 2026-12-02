@@ -188,7 +188,15 @@
     "0d139a8ebbf78323805efc9117052357dd177e3cf92c5c44e04d50ec678244ed": "2026-12-02T00:14:25.769Z",
     "385ee98c33a92ca17a58cb0f00478712e0d7938b9334fcd73f30b2dc4702dd0d": "2026-12-02T00:14:25.769Z",
     "e9439445f22079517b9c503e3f9d630a1b2705731110ba9050c67e4476f3e328": "2026-12-02T00:14:25.769Z",
-    "ddaa76b585642e04ca95da65c6a58d0bcf5c6a71b3de11ee7723947cc9cc5c87": "2026-12-02T00:14:25.769Z"
+    "ddaa76b585642e04ca95da65c6a58d0bcf5c6a71b3de11ee7723947cc9cc5c87": "2026-12-02T00:14:25.769Z",
+    "691019694848847cd9e5aa28ac905afa93c385f0f0cd723facd49ce14d585f2d": "2026-12-02T21:38:35.502Z",
+    "5cfd84483b17120b0c83ae9cf0d85d5eaf2592d282e922fce97d1d74a127a79e": "2026-12-02T21:38:35.502Z",
+    "7b9f684beb6ba512811b2eca9272c12babe974e671d0ea4ec0b372a6d543e7c2": "2026-12-02T21:38:35.502Z",
+    "f5ee0fa719105ff072b5ca1caf307906a4c64f972115b03096fb4e1bd3d1e455": "2026-12-02T21:38:35.502Z",
+    "34ee53be79f61bfc1c750bb546c65c3d02fdb6ae3b90eb9d16f854b4af57bd79": "2026-12-02T21:38:35.502Z",
+    "e7681f34c6d3824df305bb568687b6ef07e1434e650e1be52300e1ff1dfc9537": "2026-12-02T21:38:35.829Z",
+    "9ea6a3aec18e319f201252c279fe914bc35b9b4ad96cf050d3393d8e4519a89a": "2026-12-02T21:38:35.829Z",
+    "ce0a189e3e7d8f782ee575bcc64935f7c246f3351af4102dc241d8fde6691788": "2026-12-02T21:38:35.829Z"
   },
   "lastCheckDay": "2026-12-02",
   "sources": {
@@ -206,20 +214,20 @@
     ]
   },
   "sourceBackoff": {
-    "Linux.do": "2026-12-02T06:14:15.074Z",
+    "Linux.do": "2026-12-03T03:38:27.731Z",
     "Reddit posts": "2026-12-01T06:01:59.049Z",
-    "Reddit comments": "2026-12-02T00:44:15.074Z",
-    "Reddit public keyword search": "2026-12-02T00:44:15.074Z"
+    "Reddit comments": "2026-12-02T22:08:27.731Z",
+    "Reddit public keyword search": "2026-12-02T22:08:27.731Z"
   },
   "searchCredits": {
     "day": "2026-12-02",
-    "spent": 17,
-    "freeRemaining": 4972,
+    "spent": 30,
+    "freeRemaining": 4959,
     "resetsAt": "2027-01-01T00:00:00.000Z",
     "dailyLimit": 166
   },
   "xSearch": {
-    "completedAt": "2026-12-02T00:14:15.074Z"
+    "completedAt": "2026-12-02T21:38:27.731Z"
   },
-  "lastScanAt": "2026-12-02T00:14:15.074Z"
+  "lastScanAt": "2026-12-02T21:38:27.731Z"
 }

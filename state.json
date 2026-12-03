@@ -196,9 +196,19 @@
     "34ee53be79f61bfc1c750bb546c65c3d02fdb6ae3b90eb9d16f854b4af57bd79": "2026-12-02T21:38:35.502Z",
     "e7681f34c6d3824df305bb568687b6ef07e1434e650e1be52300e1ff1dfc9537": "2026-12-02T21:38:35.829Z",
     "9ea6a3aec18e319f201252c279fe914bc35b9b4ad96cf050d3393d8e4519a89a": "2026-12-02T21:38:35.829Z",
-    "ce0a189e3e7d8f782ee575bcc64935f7c246f3351af4102dc241d8fde6691788": "2026-12-02T21:38:35.829Z"
+    "ce0a189e3e7d8f782ee575bcc64935f7c246f3351af4102dc241d8fde6691788": "2026-12-02T21:38:35.829Z",
+    "0bc11f6f9b79c0dae2f0bfd821f723816f21116480d155aa85c9cbfcd9272bb0": "2026-12-03T21:11:58.916Z",
+    "c93346f0093b1e563348419f6d84c1f4c6a148ff1b6dce14c782b00a731815d4": "2026-12-03T21:11:58.916Z",
+    "a151cece5727776c33f4e6ee3ead6dd4a66ed3d925d38388420ff9c21c868578": "2026-12-03T21:11:58.916Z",
+    "a6e9ef48c7fdf2a25eb1f91c496597cfd7f239e8f753c028ac415880938ef887": "2026-12-03T21:11:58.916Z",
+    "bc8ffa4d3f0e51b0df06b187ca2806610660b67851ea6e99e7fe7b67dce602eb": "2026-12-03T21:11:58.916Z",
+    "73e095f173a7ee63e77542e8cacc9f34df3cfeb51079cb37d35f7f9d9aeac1c0": "2026-12-03T21:11:59.218Z",
+    "7c18fb6d2a851e6b55f6220ddf08c108811e881a25f25834ce21ad31d54b7ab5": "2026-12-03T21:11:59.218Z",
+    "d49a2727efc37e260ade8fb164475a32d02d755ee1d0fcbe824f9103ff41dd8f": "2026-12-03T21:11:59.218Z",
+    "a16368c797ed29657a889868335b2afc19917338e82200b4eb82dc3e385dbc06": "2026-12-03T21:11:59.218Z",
+    "850a2ff6cd1646f51d2feb611a3e24f7325673e679b5c5ec009900e5fd09c65f": "2026-12-03T21:11:59.218Z"
   },
-  "lastCheckDay": "2026-12-02",
+  "lastCheckDay": "2026-12-03",
   "sources": {
     "available": [
       "Guest pass directory",
@@ -214,20 +224,20 @@
     ]
   },
   "sourceBackoff": {
-    "Linux.do": "2026-12-03T03:38:27.731Z",
-    "Reddit posts": "2026-12-01T06:01:59.049Z",
+    "Linux.do": "2026-12-04T03:11:52.834Z",
+    "Reddit posts": "2026-12-03T21:41:52.834Z",
     "Reddit comments": "2026-12-02T22:08:27.731Z",
-    "Reddit public keyword search": "2026-12-02T22:08:27.731Z"
+    "Reddit public keyword search": "2026-12-03T21:41:52.834Z"
   },
   "searchCredits": {
-    "day": "2026-12-02",
-    "spent": 30,
-    "freeRemaining": 4959,
+    "day": "2026-12-03",
+    "spent": 12,
+    "freeRemaining": 4947,
     "resetsAt": "2027-01-01T00:00:00.000Z",
-    "dailyLimit": 166
+    "dailyLimit": 171
   },
   "xSearch": {
-    "completedAt": "2026-12-02T21:38:27.731Z"
+    "completedAt": "2026-12-03T21:11:52.834Z"
   },
-  "lastScanAt": "2026-12-02T21:38:27.731Z"
+  "lastScanAt": "2026-12-03T21:11:52.834Z"
 }

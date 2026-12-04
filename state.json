@@ -206,39 +206,46 @@
     "7c18fb6d2a851e6b55f6220ddf08c108811e881a25f25834ce21ad31d54b7ab5": "2026-12-03T21:11:59.218Z",
     "d49a2727efc37e260ade8fb164475a32d02d755ee1d0fcbe824f9103ff41dd8f": "2026-12-03T21:11:59.218Z",
     "a16368c797ed29657a889868335b2afc19917338e82200b4eb82dc3e385dbc06": "2026-12-03T21:11:59.218Z",
-    "850a2ff6cd1646f51d2feb611a3e24f7325673e679b5c5ec009900e5fd09c65f": "2026-12-03T21:11:59.218Z"
+    "850a2ff6cd1646f51d2feb611a3e24f7325673e679b5c5ec009900e5fd09c65f": "2026-12-03T21:11:59.218Z",
+    "24d7496ad987f32b298480808a3ff84084fabd21fc97ed2ddb9057317bf05f19": "2026-12-04T19:27:53.473Z",
+    "ed6b3ae223836fcfbc700f804c7a3d2e645c01e596833ab7a7f07f77fb408d6a": "2026-12-04T19:27:53.473Z",
+    "62d1d6d7dda537b8652f956649aea564db73895383aa3f2c580e9baf77f6fdca": "2026-12-04T19:27:53.473Z",
+    "9342db2c56384e0b8372eef27f60200128516ba35fd9f5274f58994dce4c0746": "2026-12-04T19:27:53.473Z",
+    "b74ecf030d07556dbd053bae7cd0e5f3dfd3a9c920b29493d949d2d018262d48": "2026-12-04T19:27:53.473Z",
+    "e97680453fa84636f4335c828a06e807be4e42267ea0592ed038d71355b608f7": "2026-12-04T19:27:53.808Z",
+    "c05590d5e91bedbc865b66fb4488a610809e85078701456ddbfd0edd42fad84a": "2026-12-04T19:27:53.808Z",
+    "90b8768fc320edd50e3bae47990b6de6837bb38f6348f5a31940de46f3562601": "2026-12-04T19:27:53.808Z"
   },
   "lastCheckDay": "2026-12-04",
   "sources": {
     "available": [
       "Guest pass directory",
       "NodeLoc",
-      "Hacker News"
+      "Hacker News",
+      "X public keyword search"
     ],
     "unavailable": [
       "Linux.do",
-      "X public keyword search",
       "Reddit public keyword search",
       "Reddit posts",
       "Reddit comments"
     ]
   },
   "sourceBackoff": {
-    "Linux.do": "2026-12-04T16:39:37.395Z",
+    "Linux.do": "2026-12-05T01:27:42.543Z",
     "Reddit posts": "2026-12-03T21:41:52.834Z",
-    "Reddit comments": "2026-12-04T11:09:37.395Z",
-    "Reddit public keyword search": "2026-12-04T11:09:37.395Z",
-    "X public keyword search": "2026-12-04T11:09:37.395Z"
+    "Reddit comments": "2026-12-04T19:57:42.543Z",
+    "Reddit public keyword search": "2026-12-04T19:57:42.543Z"
   },
   "searchCredits": {
     "day": "2026-12-04",
-    "spent": 0,
-    "freeRemaining": 4947,
+    "spent": 14,
+    "freeRemaining": 4933,
     "resetsAt": "2027-01-01T00:00:00.000Z",
     "dailyLimit": 176
   },
   "xSearch": {
-    "completedAt": "2026-12-03T21:11:52.834Z"
+    "completedAt": "2026-12-04T19:27:42.543Z"
   },
-  "lastScanAt": "2026-12-04T10:39:37.395Z"
+  "lastScanAt": "2026-12-04T19:27:42.543Z"
 }

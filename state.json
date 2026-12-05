@@ -214,9 +214,16 @@
     "b74ecf030d07556dbd053bae7cd0e5f3dfd3a9c920b29493d949d2d018262d48": "2026-12-04T19:27:53.473Z",
     "e97680453fa84636f4335c828a06e807be4e42267ea0592ed038d71355b608f7": "2026-12-04T19:27:53.808Z",
     "c05590d5e91bedbc865b66fb4488a610809e85078701456ddbfd0edd42fad84a": "2026-12-04T19:27:53.808Z",
-    "90b8768fc320edd50e3bae47990b6de6837bb38f6348f5a31940de46f3562601": "2026-12-04T19:27:53.808Z"
+    "90b8768fc320edd50e3bae47990b6de6837bb38f6348f5a31940de46f3562601": "2026-12-04T19:27:53.808Z",
+    "017e3b57097884a4ac3906bc7c02a90b9099bbd58ed86ed3e6b6e604bf9343f0": "2026-12-05T01:58:48.826Z",
+    "48c58158b82a355ff18adcbc63815a1e6b40beca4677f8e70e2e9ea4c081f34c": "2026-12-05T01:58:48.826Z",
+    "cb2ff73143b08f7cab863ecd6d8b983771c1d6d2bd9bbf0e5e04e9a76b777661": "2026-12-05T01:58:48.826Z",
+    "b2e1f2e455432d9fe6737943fb15b46c32c9cd4163b4ed8037ad3edfbab6b890": "2026-12-05T01:58:48.826Z",
+    "9e742977e6885cf676d48cb4449619bde3f8ced180c6ccd69aed6dab08d44e5c": "2026-12-05T01:58:48.826Z",
+    "3d2becd208d660c9374b717b9b3803313cda851cf8a1b09974019db8845848d9": "2026-12-05T01:58:49.196Z",
+    "51dc8a42ffba32f83c7452e11db82348355fc56d70f39a79de2ca98caa3c10eb": "2026-12-05T01:58:49.196Z"
   },
-  "lastCheckDay": "2026-12-04",
+  "lastCheckDay": "2026-12-05",
   "sources": {
     "available": [
       "Guest pass directory",
@@ -232,20 +239,20 @@
     ]
   },
   "sourceBackoff": {
-    "Linux.do": "2026-12-05T01:27:42.543Z",
+    "Linux.do": "2026-12-05T07:58:42.461Z",
     "Reddit posts": "2026-12-03T21:41:52.834Z",
-    "Reddit comments": "2026-12-04T19:57:42.543Z",
-    "Reddit public keyword search": "2026-12-04T19:57:42.543Z"
+    "Reddit comments": "2026-12-05T02:28:42.461Z",
+    "Reddit public keyword search": "2026-12-05T02:28:42.461Z"
   },
   "searchCredits": {
-    "day": "2026-12-04",
-    "spent": 14,
-    "freeRemaining": 4933,
+    "day": "2026-12-05",
+    "spent": 10,
+    "freeRemaining": 4923,
     "resetsAt": "2027-01-01T00:00:00.000Z",
-    "dailyLimit": 176
+    "dailyLimit": 182
   },
   "xSearch": {
-    "completedAt": "2026-12-04T19:27:42.543Z"
+    "completedAt": "2026-12-05T01:58:42.461Z"
   },
-  "lastScanAt": "2026-12-04T19:27:42.543Z"
+  "lastScanAt": "2026-12-05T01:58:42.461Z"
 }

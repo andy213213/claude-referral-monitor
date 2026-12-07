@@ -248,39 +248,53 @@
     "604f4442da1aa8ecee109c18e3036edde8d651e16c1e351dea39432f8fb7b2cf": "2026-12-06T00:46:35.264Z",
     "3cb829b68d1af0a20f005784d445e3867b8368db5aad58cf814ef5690cad2eaa": "2026-12-06T00:46:35.264Z",
     "0e3bc7dd322488f79aa8ad9e829d96c9d6f972e11abf25d7f059d505f65cd4d2": "2026-12-06T00:46:35.264Z",
-    "b9b4ecaf5350dcfdbf06666152520ed3bbb9a3a620c471ea97152b89fa221d8b": "2026-12-06T00:46:35.264Z"
+    "b9b4ecaf5350dcfdbf06666152520ed3bbb9a3a620c471ea97152b89fa221d8b": "2026-12-06T00:46:35.264Z",
+    "a16f24753bef4faac722f7f41a4ad5a6c322a4d28059c647d279070a4547f9d1": "2026-12-07T16:03:44.391Z",
+    "25ee1d44d4ecb44c52ad8821d52da832d7a330a5a0d67678ad38d50b14d76123": "2026-12-07T16:03:44.391Z",
+    "24045693ac24ec6187c88b1eff3d8c574df726d7ef8a5034281ffddbebf0369e": "2026-12-07T16:03:44.391Z",
+    "c46402310455e8d5b6adb90b0b9c4be082a8cc04c9957fddb86502ff8e032765": "2026-12-07T16:03:44.391Z",
+    "745503990c310afe58bf01af366ffb5349fa83510126d0d7c0fe14c170cdfcec": "2026-12-07T16:03:44.391Z",
+    "a62f3a04fb50b78e420f808036823e1a4b437b46c7d9a81a693bcb29da32fb5e": "2026-12-07T16:03:44.705Z",
+    "5c4fd48577e780298cd13502b45aa36afd5003b57b5a7e1b98af38d645f20e9d": "2026-12-07T16:03:44.705Z",
+    "12bb32dacbdc1cb2b35c826d5b6e615c26f9d2ecbdb0de97c74df9ff0fb962b2": "2026-12-07T16:03:44.705Z",
+    "ca98e8f1533df60b9124f984247c5fa792f4505e7bf63642d392ecda96a2227a": "2026-12-07T16:03:44.705Z",
+    "a8f9cf40c19523f10188be96c74e39613b60fc9c2afe195aa2453479c1bf6784": "2026-12-07T16:03:44.705Z",
+    "b8dc0c89031ac54757fa96b2569adf93f2494715a784c407aaee35d29b89795e": "2026-12-07T16:03:45.022Z",
+    "e38eb0f3fc42121095a94ead126fc51ed3c1e399d4917851f7213c35fb730dc2": "2026-12-07T16:03:45.022Z",
+    "9d7f52965402e461d9093701112ac7222edeeea487dc47f3df03593640620b48": "2026-12-07T16:03:45.022Z",
+    "48ad77c4f7f952ebe45e317166d83e81c7f8da68f0b7e46eff6f99b41380c254": "2026-12-07T16:03:45.022Z",
+    "df77b02e6cc0f3b4b34d37791a472fd68c341bbbf7195bd84a9f4aa8dcd3f113": "2026-12-07T16:03:45.022Z"
   },
   "lastCheckDay": "2026-12-07",
   "sources": {
     "available": [
       "Guest pass directory",
       "NodeLoc",
-      "Hacker News"
+      "Hacker News",
+      "X public keyword search"
     ],
     "unavailable": [
       "Linux.do",
-      "X public keyword search",
       "Reddit public keyword search",
       "Reddit posts",
       "Reddit comments"
     ]
   },
   "sourceBackoff": {
-    "Linux.do": "2026-12-07T05:31:22.049Z",
-    "Reddit posts": "2026-12-06T17:52:36.034Z",
+    "Linux.do": "2026-12-07T22:03:27.207Z",
+    "Reddit posts": "2026-12-07T16:33:27.207Z",
     "Reddit comments": "2026-12-07T05:00:49.622Z",
-    "Reddit public keyword search": "2026-12-07T05:00:49.622Z",
-    "X public keyword search": "2026-12-07T05:00:49.622Z"
+    "Reddit public keyword search": "2026-12-07T16:33:27.207Z"
   },
   "searchCredits": {
     "day": "2026-12-07",
-    "spent": 0,
-    "freeRemaining": 4868,
+    "spent": 31,
+    "freeRemaining": 4837,
     "resetsAt": "2027-01-01T00:00:00.000Z",
     "dailyLimit": 194
   },
   "xSearch": {
-    "completedAt": "2026-12-06T00:46:26.801Z"
+    "completedAt": "2026-12-07T16:03:27.207Z"
   },
-  "lastScanAt": "2026-12-07T04:30:49.622Z"
+  "lastScanAt": "2026-12-07T16:03:27.207Z"
 }

@@ -277,9 +277,11 @@
     "2ba3d1f364e84e10c2ff50edec63b4a18114292f647578095d6d7556cb8d87cc": "2026-12-08T16:30:13.842Z",
     "36265537ab982f5b063c74063c856963899955a5568d1d39c4e3728c306c838c": "2026-12-08T16:30:13.842Z",
     "a8f90b6480096c46473a46d029e517afce0398868c7abb2e77f750eb9ae5a7ef": "2026-12-08T16:30:13.842Z",
-    "a3929bc011864732d9c42d07c55f94a53e65d4e30b2a8ac32e9a77c111c28ffb": "2026-12-08T16:30:13.842Z"
+    "a3929bc011864732d9c42d07c55f94a53e65d4e30b2a8ac32e9a77c111c28ffb": "2026-12-08T16:30:13.842Z",
+    "61aedb844ecfc2b5427f26a4732d780b029c21c382019adcf41c5c07791ff65a": "2026-12-09T02:02:42.924Z",
+    "50f755e44186fef8af4c1bb562c65ea220414af9eaee31cb6d7e5c9f56c44eea": "2026-12-09T02:02:42.924Z"
   },
-  "lastCheckDay": "2026-12-08",
+  "lastCheckDay": "2026-12-09",
   "sources": {
     "available": [
       "Guest pass directory",
@@ -295,20 +297,20 @@
     ]
   },
   "sourceBackoff": {
-    "Linux.do": "2026-12-08T22:29:59.499Z",
-    "Reddit posts": "2026-12-08T05:30:39.579Z",
+    "Linux.do": "2026-12-09T08:02:30.804Z",
+    "Reddit posts": "2026-12-09T02:32:30.804Z",
     "Reddit comments": "2026-12-08T16:59:59.499Z",
-    "Reddit public keyword search": "2026-12-08T16:59:59.499Z"
+    "Reddit public keyword search": "2026-12-09T02:32:30.804Z"
   },
   "searchCredits": {
-    "day": "2026-12-08",
-    "spent": 21,
-    "freeRemaining": 4816,
+    "day": "2026-12-09",
+    "spent": 9,
+    "freeRemaining": 4807,
     "resetsAt": "2027-01-01T00:00:00.000Z",
-    "dailyLimit": 201
+    "dailyLimit": 209
   },
   "xSearch": {
-    "completedAt": "2026-12-08T16:29:59.499Z"
+    "completedAt": "2026-12-09T02:02:30.804Z"
   },
-  "lastScanAt": "2026-12-08T16:29:59.499Z"
+  "lastScanAt": "2026-12-09T02:02:30.804Z"
 }
